@@ -1,0 +1,16 @@
+# Django
+db.sqlite3
+*.sqlite3
+media/
+excel_files/
+
+# Virtualenv
+env/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Env & secrets
+.env
